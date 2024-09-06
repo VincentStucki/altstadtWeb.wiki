@@ -1,9 +1,9 @@
 ## -- 06.09.2024
-Was?
+Was habe ich gemacht?
 
-Problem?
+Wo gabs Probleme?
 
-Wie Weiter?
+Wie geht's weiter?
 
 
 ***
