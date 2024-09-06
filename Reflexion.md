@@ -8,6 +8,9 @@ Die ganten Margins gaben mir Probleme, weil gewisse Blöcke grösser sind als si
 Wie geht's weiter?
 Bilder erstelln und Animationen
 
+<img width="826" alt="6September" src="https://github.com/user-attachments/assets/2275bfcc-54a7-463f-83c4-f0b6c599787a">
+
+
 ***
 
 ## --
