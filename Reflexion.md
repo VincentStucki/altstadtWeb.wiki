@@ -12,7 +12,18 @@ Bilder erstelln und Animationen
 
 
 ***
+## -- 13.09.2024
+Was habe ich gemacht?
+Carousel und eine wenig CSS
 
+Wo gabs Probleme?
+Das Zentrieren gibt mir schwierigkeiten
+
+Wie geht's weiter?
+Components erstellen und Animationen
+
+
+***
 ## --
 Was habe ich gemacht?
 
