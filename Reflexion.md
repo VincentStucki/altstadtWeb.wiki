@@ -1,3 +1,13 @@
+## 30.08.2024
+Was habe ich gemacht?
+Ich habe nach einer Idee gesucht und mache als Webseite eine Eindrucksseite für die Altstadt Winterthur
+
+Wo gabs Probleme?
+Wo die Fotos gemacht werden sollten.
+
+Wie geht's weiter?
+Wireframe
+
 ## -- 06.09.2024
 Was habe ich gemacht?
 Erstmalige Struktur der Webseite fertig
