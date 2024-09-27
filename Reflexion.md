@@ -27,11 +27,24 @@ Was habe ich gemacht?
 Carousel und eine wenig CSS
 
 Wo gabs Probleme?
-Das Zentrieren gibt mir schwierigkeiten
+Das Zentrieren gibt mir Schwierigkeiten
 
 Wie geht's weiter?
 Components erstellen und Animationen
 
+
+***
+## -- 27.09.2024
+Was habe ich gemacht?
+Ich habe an der Animation gearbeitet und die Navbar fertig gestellt
+
+Wo gabs Probleme?
+wie ich es noch weiter ausbauen möchte
+
+Wie geht's weiter?
+Bilder fertig stellen, wie auch videos
+
+<img width="802" alt="image" src="https://github.com/user-attachments/assets/e4f7f83b-d629-439b-a0ba-49d683d4e4a7">
 
 ***
 ## --
@@ -40,3 +53,4 @@ Was habe ich gemacht?
 Wo gabs Probleme?
 
 Wie geht's weiter?
+
