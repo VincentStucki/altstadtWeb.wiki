@@ -47,6 +47,19 @@ Bilder fertig stellen, wie auch videos
 <img width="802" alt="image" src="https://github.com/user-attachments/assets/e4f7f83b-d629-439b-a0ba-49d683d4e4a7">
 
 ***
+## -- 25.10.2024
+Was habe ich gemacht?
+Ich habe die Planung erweitert und konkreter beschrieben.
+Ich habe die Backlogs erweitert und genauerer beschrieben.
+<img width="861" alt="image" src="https://github.com/user-attachments/assets/72c01e7c-26c2-4963-b880-1b76831abb9c">
+
+
+Wo gabs Probleme?
+Zu wissen wie ich weiter vorgehe bei der Programmierung der Webseite.
+
+Wie geht's weiter?
+Bilder einfügen und passend strukturieren.
+
 ## --
 Was habe ich gemacht?
 
