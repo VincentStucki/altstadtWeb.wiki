@@ -55,9 +55,11 @@ Ich habe die Backlogs erweitert und genauerer beschrieben.
 
 
 Wo gabs Probleme?
+
 Zu wissen wie ich weiter vorgehe bei der Programmierung der Webseite.
 
 Wie geht's weiter?
+
 Bilder einfügen und passend strukturieren.
 
 ## --
