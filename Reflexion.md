@@ -49,8 +49,10 @@ Bilder fertig stellen, wie auch videos
 ***
 ## -- 25.10.2024
 Was habe ich gemacht?
+
 Ich habe die Planung erweitert und konkreter beschrieben.
 Ich habe die Backlogs erweitert und genauerer beschrieben.
+
 <img width="861" alt="image" src="https://github.com/user-attachments/assets/72c01e7c-26c2-4963-b880-1b76831abb9c">
 
 
