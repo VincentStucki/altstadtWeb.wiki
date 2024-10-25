@@ -12,4 +12,14 @@ Die Bilder werden Sehenswürdigkeiten, Shops und weiteres geben.
 
 ## Zielsetzung
 
+Das Ziel der Webseite ist es, Besucher und Einheimischen die Altstadt Winterthur auf eine eindrucksvolle und interaktive Weise näherzubringen. Die Webseite soll historische Informationen vermitteln, Sehenswürdigkeiten präsentieren und die besonderen Geschäfte der Altstadt visuell hervorheben. Durch den Einsatz von Zeitraffer-Videos und einer interaktiven Bildergalerie können Nutzer die dynamische Atmosphäre der Altstadt erleben. Die Google Maps-Integration soll es erleichtern, die Standorte der einzelnen Sehenswürdigkeiten zu finden und eine Route durch die Altstadt zu planen.
+
 ## Bild- Video Galerie
+
+Die Bild- und Videogalerie wird als zentrales Element der Webseite die Highlights der Altstadt zeigen. Sie umfasst:
+
+- **Sehenswürdigkeiten**: Bekannte historische Gebäude und Plätze.
+- **Geschäfte und Lokale**: Eine Auswahl der charakteristischen Shops und Restaurants.
+- **Zeitraffer-Videos**: Dynamische Darstellungen des Stadtlebens und besonderer Momente, z. B. Menschenströme zu verschiedenen Tageszeiten.
+
+Diese Galerie soll Nutzer dazu einladen, die Vielfalt und den Charme der Altstadt zu entdecken und als Inspirationsquelle für einen Besuch dienen.
