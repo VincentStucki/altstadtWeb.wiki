@@ -76,6 +76,17 @@ Wie geht's weiter?
 
 Bilder einfügen und passend strukturieren.
 
+## -- 01.11.2024
+Was habe ich gemacht?
+Überarbeitung gewisser Dinge
+
+Wo gabs Probleme?
+viele Errors, die habe ich aber fixen können.
+
+Wie geht's weiter?
+Bilder einfügen und passend strukturieren.
+
+
 ## --
 Was habe ich gemacht?
 
