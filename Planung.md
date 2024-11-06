@@ -43,6 +43,7 @@ Der Wireframe (WireframeAltstadt.pdf) enthält eine grobe Skizze der Layoutstruk
 3. Sehenswürdigkeiten
 4. Video
 5. Allg. Bilder
+6. Google Maps
 
 [WireframeAltstadt.pdf](https://github.com/user-attachments/files/16816881/WireframeAltstadt.pdf)
 
