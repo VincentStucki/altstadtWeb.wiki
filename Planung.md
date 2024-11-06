@@ -40,7 +40,7 @@ Der Wireframe (WireframeAltstadt.pdf) enthält eine grobe Skizze der Layoutstruk
 
 [WireframeAltstadt.pdf](https://github.com/user-attachments/files/16816881/WireframeAltstadt.pdf)
 
-<img width="200" alt="Wireframe" src="https://github.com/user-attachments/assets/e790cd11-2519-49e1-bd69-ed60f5c1faf0">
+<img width="250" alt="Wireframe" src="https://github.com/user-attachments/assets/e790cd11-2519-49e1-bd69-ed60f5c1faf0">
 
 ## Zielsetzung
 
