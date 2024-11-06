@@ -57,7 +57,7 @@ Die Bild- und Videogalerie wird als zentrales Element der Webseite die Highlight
 Diese Galerie soll Nutzer dazu einladen, die Vielfalt und den Charme der Altstadt zu entdecken und als Inspirationsquelle für einen Besuch dienen.
 
 ### Storyboard
-Eine Standaufnahme beim Eingang im Zeitraffe form
+Eine Standaufnahme beim Eingang im Zeitrafferform
 
 <img width="274" alt="Zeitraffer Zeichnung" src="https://github.com/user-attachments/assets/efefb0da-91bc-44ca-9125-a41fbf3d1d81">
 
