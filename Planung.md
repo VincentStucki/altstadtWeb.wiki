@@ -57,6 +57,7 @@ Diese Galerie soll Nutzer dazu einladen, die Vielfalt und den Charme der Altstad
 
 ### Storyboard
 Eine Standaufnahme beim Eingang im Zeitraffe form
+
 <img width="274" alt="Zeitraffer Zeichnung" src="https://github.com/user-attachments/assets/efefb0da-91bc-44ca-9125-a41fbf3d1d81">
 
 
