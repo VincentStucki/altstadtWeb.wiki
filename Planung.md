@@ -40,7 +40,7 @@ Der Wireframe (WireframeAltstadt.pdf) enthält eine grobe Skizze der Layoutstruk
 
 [WireframeAltstadt.pdf](https://github.com/user-attachments/files/16816881/WireframeAltstadt.pdf)
 
-<img width="166" alt="Wireframe" src="https://github.com/user-attachments/assets/e790cd11-2519-49e1-bd69-ed60f5c1faf0">
+<img width="200" alt="Wireframe" src="https://github.com/user-attachments/assets/e790cd11-2519-49e1-bd69-ed60f5c1faf0">
 
 ## Zielsetzung
 
@@ -50,7 +50,7 @@ Das Ziel der Webseite ist es, Besucher und Einheimischen die Altstadt Winterthur
 
 Die Bild- und Videogalerie wird als zentrales Element der Webseite die Highlights der Altstadt zeigen. Sie umfasst:
 
-- **Sehenswürdigkeiten**: Bekannte historische Gebäude und Plätze.
+- **Sehenswürdigkeiten**: Bekannte historische Gebäude und Plätze. (Migros, Brunnen, Märkte, ...)
 - **Geschäfte und Lokale**: Eine Auswahl der charakteristischen Shops und Restaurants.
 - **Zeitraffer-Videos**: Dynamische Darstellungen des Stadtlebens und besonderer Momente, z. B. Menschenströme zu verschiedenen Tageszeiten.
 
