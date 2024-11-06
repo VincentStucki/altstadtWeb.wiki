@@ -63,7 +63,8 @@ Eine Standaufnahme beim Eingang im Zeitrafferform vom Altstadt
 
 Ein Zeitraffervideo in der ich die ganze Hauptstrasse der Altstadt filme
 
-<img width="470" alt="image" src="https://github.com/user-attachments/assets/93296e98-f16d-40c7-b191-f6dd89c95590">
+<img width="479" alt="image" src="https://github.com/user-attachments/assets/edea83e5-c169-49c9-84d9-d4fdf7a9ba8c">
+
 
 
 
