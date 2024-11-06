@@ -57,12 +57,17 @@ Die Bild- und Videogalerie wird als zentrales Element der Webseite die Highlight
 Diese Galerie soll Nutzer dazu einladen, die Vielfalt und den Charme der Altstadt zu entdecken und als Inspirationsquelle für einen Besuch dienen.
 
 ### Storyboard
-Eine Standaufnahme beim Eingang im Zeitrafferform
+Eine Standaufnahme beim Eingang im Zeitrafferform vom Altstadt
 
 <img width="274" alt="Zeitraffer Zeichnung" src="https://github.com/user-attachments/assets/efefb0da-91bc-44ca-9125-a41fbf3d1d81">
 
+Ein Zeitraffervideo in der ich die ganze Hauptstrasse der Altstadt filme
+<img width="470" alt="image" src="https://github.com/user-attachments/assets/93296e98-f16d-40c7-b191-f6dd89c95590">
+
+
 
 ## Zielgruppe
+Menschen, die gerne mehr über Winterthur vor allem über die Altstadt wissen wollen.
 <img width="371" alt="Story" src="https://github.com/user-attachments/assets/096ff94b-cccf-4fbc-9c74-35096696db59">
 
 
