@@ -13,9 +13,9 @@ Shops und Lokale: Eine Übersicht über charakteristische Geschäfte, Cafés und
 
 3. Interaktive Bild- und Videogalerie:
 
-Bildgalerie: Die Fotosammlung zeigt die Schönheit der Altstadt in verschiedenen Tageszeiten und Jahreszeiten. Historische Gebäude und Geschäfte werden anschaulich dargestellt.
+- Bildgalerie: Die Fotosammlung zeigt die Schönheit der Altstadt in verschiedenen Tageszeiten und Jahreszeiten. Historische Gebäude und Geschäfte werden anschaulich dargestellt.
 
-Zeitraffer-Videos: Kurzvideos, die das dynamische Leben der Altstadt einfangen. Diese Videos zeigen z. B. Menschenströme zu verschiedenen Tageszeiten oder interessante Stadtansichten im Zeitraffer. Auch besondere Momente wie saisonale Feste oder Markttage könnten in den Videos eingefangen werden.
+- Zeitraffer-Videos: Kurzvideos, die das dynamische Leben der Altstadt einfangen. Diese Videos zeigen z. B. Menschenströme zu verschiedenen Tageszeiten oder interessante Stadtansichten im Zeitraffer. Auch besondere Momente wie saisonale Feste oder Markttage könnten in den Videos eingefangen werden.
 
 4. Google Maps Integration: Eine interaktive Karte ermöglicht es Nutzern, die genauen Standorte der Sehenswürdigkeiten, Geschäfte und anderer interessanter Orte zu finden. Außerdem bietet die Karte eine Routenplanung, um eine selbstgeführte Tour durch die Altstadt zu erstellen. Diese Funktion ist besonders nützlich für Besucher, die die Altstadt auf eigene Faust erkunden möchten.
 
