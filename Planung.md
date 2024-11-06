@@ -59,9 +59,10 @@ Diese Galerie soll Nutzer dazu einladen, die Vielfalt und den Charme der Altstad
 ### Storyboard
 Eine Standaufnahme beim Eingang im Zeitrafferform vom Altstadt
 
-<img width="274" alt="Zeitraffer Zeichnung" src="https://github.com/user-attachments/assets/efefb0da-91bc-44ca-9125-a41fbf3d1d81">
+<img width="470" alt="image" src="https://github.com/user-attachments/assets/5304ac26-fb6f-43b5-9e5e-6b766643b84e">
 
 Ein Zeitraffervideo in der ich die ganze Hauptstrasse der Altstadt filme
+
 <img width="470" alt="image" src="https://github.com/user-attachments/assets/93296e98-f16d-40c7-b191-f6dd89c95590">
 
 
