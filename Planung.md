@@ -1,10 +1,28 @@
 # Planung 
 
-Meine Idee ist es, eine Webseite über die Altstadt Winterthur zu erstellen. Inhalt besteht aus der Geschichte, Beschreibung einzelner Orte/Fotos/Videos und Google Maps. 
-Die Videos werden Zeitraffers sein, entweder eine Aufnahme gestoppt oder im Lauf oder beides. 
-Die Bilder werden Sehenswürdigkeiten, Shops und weiteres geben.
+Die Webseite zur Altstadt Winterthur soll eine interaktive Plattform für Besucher und Einheimische bieten, die sowohl historisch wertvolle Informationen als auch aktuelle Attraktionen der Altstadt präsentiert. Das Ziel ist es, den kulturellen Reichtum, die architektonische Schönheit und das lebendige Stadtleben auf ansprechende Weise zu vermitteln.
 
-## Wireframe
+## Funktionen und Inhalte der Webseite
+
+1. Historische Übersicht: Eine gut strukturierte Sektion, die die Geschichte Winterthurs und insbesondere der Altstadt beleuchtet. Sie umfasst die wichtigsten Epochen, berühmte Persönlichkeiten, historische Ereignisse und deren Einfluss auf die Stadtentwicklung.
+
+2. Detaillierte Ortsbeschreibungen:
+
+Sehenswürdigkeiten: Darstellung wichtiger historischer Gebäude und Plätze, wie z. B. Kirchen, Denkmäler und alte Wohnhäuser.
+Shops und Lokale: Eine Übersicht über charakteristische Geschäfte, Cafés und Restaurants, die das besondere Flair der Altstadt ausmachen. Hier könnten Öffnungszeiten, Besonderheiten des Angebots und die Historie des jeweiligen Ortes dargestellt werden.
+
+3. Interaktive Bild- und Videogalerie:
+
+Bildgalerie: Die Fotosammlung zeigt die Schönheit der Altstadt in verschiedenen Tageszeiten und Jahreszeiten. Historische Gebäude und Geschäfte werden anschaulich dargestellt.
+Zeitraffer-Videos: Kurzvideos, die das dynamische Leben der Altstadt einfangen. Diese Videos zeigen z. B. Menschenströme zu verschiedenen Tageszeiten oder interessante Stadtansichten im Zeitraffer. Auch besondere Momente wie saisonale Feste oder Markttage könnten in den Videos eingefangen werden.
+
+4. Google Maps Integration: Eine interaktive Karte ermöglicht es Nutzern, die genauen Standorte der Sehenswürdigkeiten, Geschäfte und anderer interessanter Orte zu finden. Außerdem bietet die Karte eine Routenplanung, um eine selbstgeführte Tour durch die Altstadt zu erstellen. Diese Funktion ist besonders nützlich für Besucher, die die Altstadt auf eigene Faust erkunden möchten.
+
+5. Integrierte Wegweiser und Empfehlungen: Hinweise zu empfohlenen Touren, z. B. Rundgänge durch die Altstadt mit Highlights und kulturellen Stopps. Auch saisonale Besonderheiten, wie Weihnachtsmärkte oder spezielle Stadtführungen, könnten hier erwähnt werden.
+
+## Wireframe und Design
+
+Der Wireframe (WireframeAltstadt.pdf) enthält eine grobe Skizze der Layoutstruktur und zeigt, wie die Inhalte platziert werden sollen. Die Bild- und Videogalerie wird als zentrales Element hervorgehoben, um die Aufmerksamkeit direkt auf die visuellen Eindrücke der Altstadt zu lenken. Ein schlichtes, modernes Design wird genutzt, um die historische Atmosphäre zu unterstützen, aber den Nutzer nicht vom Inhalt abzulenken.
 
 [WireframeAltstadt.pdf](https://github.com/user-attachments/files/16816881/WireframeAltstadt.pdf)
 
@@ -23,3 +41,13 @@ Die Bild- und Videogalerie wird als zentrales Element der Webseite die Highlight
 - **Zeitraffer-Videos**: Dynamische Darstellungen des Stadtlebens und besonderer Momente, z. B. Menschenströme zu verschiedenen Tageszeiten.
 
 Diese Galerie soll Nutzer dazu einladen, die Vielfalt und den Charme der Altstadt zu entdecken und als Inspirationsquelle für einen Besuch dienen.
+
+## Technische Umsetzung
+
+Für die Entwicklung könnte ein Content-Management-System oder ein Framework wie Next.js genutzt werden, um eine schnelle, interaktive und benutzerfreundliche Webseite zu gestalten.
+
+
+
+
+
+
