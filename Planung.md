@@ -2,6 +2,19 @@
 
 Die Webseite zur Altstadt Winterthur soll eine interaktive Plattform für Besucher und Einheimische bieten, die sowohl historisch wertvolle Informationen als auch aktuelle Attraktionen der Altstadt präsentiert. Das Ziel ist es, den kulturellen Reichtum, die architektonische Schönheit und das lebendige Stadtleben auf ansprechende Weise zu vermitteln.
 
+# Inhaltsverzeichnis
+
+- [Funktionen und Inhalte der Webseite](#funktionen-und-inhalte-der-webseite)
+  - [1. Historische Übersicht](#1-historische-übersicht)
+  - [2. Detaillierte Ortsbeschreibungen](#2-detaillierte-ortsbeschreibungen)
+  - [3. Interaktive Bild- und Videogalerie](#3-interaktive-bild--und-videogalerie)
+  - [4. Google Maps Integration](#4-google-maps-integration)
+  - [5. Integrierte Wegweiser und Empfehlungen](#5-integrierte-wegweiser-und-empfehlungen)
+- [Wireframe und Design](#wireframe-und-design)
+- [Zielsetzung](#zielsetzung)
+- [Bild- und Videogalerie](#bild--und-videogalerie)
+- [Technische Umsetzung](#technische-umsetzung)
+
 ## Funktionen und Inhalte der Webseite
 
 1. Historische Übersicht: Eine gut strukturierte Sektion, die die Geschichte Winterthurs und insbesondere der Altstadt beleuchtet. Sie umfasst die wichtigsten Epochen, berühmte Persönlichkeiten, historische Ereignisse und deren Einfluss auf die Stadtentwicklung.
