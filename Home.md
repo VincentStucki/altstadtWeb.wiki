@@ -1,1 +1,1 @@
-Eine Webseite über die Altstadt Winterthur
+Die Webseite zur Altstadt Winterthur soll eine interaktive Plattform für Besucher und Einheimische bieten, die sowohl historisch wertvolle Informationen als auch aktuelle Attraktionen der Altstadt präsentiert. Das Ziel ist es, den kulturellen Reichtum, die architektonische Schönheit und das lebendige Stadtleben auf ansprechende Weise zu vermitteln.
