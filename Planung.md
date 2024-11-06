@@ -13,6 +13,7 @@ Die Webseite zur Altstadt Winterthur soll eine interaktive Plattform für Besuch
 - [Wireframe und Design](#wireframe-und-design)
 - [Zielsetzung](#zielsetzung)
 - [Bild- und Videogalerie](#bild--und-videogalerie)
+- [Zielgruppe](#zielgruppe)
 - [Technische Umsetzung](#technische-umsetzung)
 
 ## Funktionen und Inhalte der Webseite
