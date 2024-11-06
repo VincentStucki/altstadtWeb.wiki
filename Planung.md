@@ -74,7 +74,7 @@ Menschen, die gerne mehr über Winterthur vor allem über die Altstadt wissen wo
 
 
 ## Technische Umsetzung
-Für die Entwicklung könnte ein Content-Management-System oder ein Framework wie Next.js genutzt werden, um eine schnelle, interaktive und benutzerfreundliche Webseite zu gestalten.
+Für die Entwicklung könnte ein Content-Management-System oder ein Framework wie React genutzt werden, um eine schnelle, interaktive und benutzerfreundliche Webseite zu gestalten.
 
 
 
