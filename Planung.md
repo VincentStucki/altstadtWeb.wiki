@@ -7,7 +7,6 @@ Die Webseite zur Altstadt Winterthur soll eine interaktive Plattform für Besuch
 1. Historische Übersicht: Eine gut strukturierte Sektion, die die Geschichte Winterthurs und insbesondere der Altstadt beleuchtet. Sie umfasst die wichtigsten Epochen, berühmte Persönlichkeiten, historische Ereignisse und deren Einfluss auf die Stadtentwicklung.
 
 2. Detaillierte Ortsbeschreibungen:
-
 Sehenswürdigkeiten: Darstellung wichtiger historischer Gebäude und Plätze, wie z. B. Kirchen, Denkmäler und alte Wohnhäuser.
 Shops und Lokale: Eine Übersicht über charakteristische Geschäfte, Cafés und Restaurants, die das besondere Flair der Altstadt ausmachen. Hier könnten Öffnungszeiten, Besonderheiten des Angebots und die Historie des jeweiligen Ortes dargestellt werden.
 
