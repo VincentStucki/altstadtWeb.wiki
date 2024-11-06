@@ -38,6 +38,12 @@ Shops und Lokale: Eine Übersicht über charakteristische Geschäfte, Cafés und
 
 Der Wireframe (WireframeAltstadt.pdf) enthält eine grobe Skizze der Layoutstruktur und zeigt, wie die Inhalte platziert werden sollen. Die Bild- und Videogalerie wird als zentrales Element hervorgehoben, um die Aufmerksamkeit direkt auf die visuellen Eindrücke der Altstadt zu lenken. Ein schlichtes, modernes Design wird genutzt, um die historische Atmosphäre zu unterstützen, aber den Nutzer nicht vom Inhalt abzulenken.
 
+1. Titel
+2. Geschichte
+3. Sehenswürdigkeiten
+4. Video
+5. Allg. Bilder
+
 [WireframeAltstadt.pdf](https://github.com/user-attachments/files/16816881/WireframeAltstadt.pdf)
 
 <img width="250" alt="Wireframe" src="https://github.com/user-attachments/assets/e790cd11-2519-49e1-bd69-ed60f5c1faf0">
