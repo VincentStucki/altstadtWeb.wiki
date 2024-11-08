@@ -87,6 +87,14 @@ Wie geht's weiter?
 Bilder einfügen und passend strukturieren.
 
 
+## -- 08.11.2024
+Was habe ich gemacht?
+
+Wo gabs Probleme?
+
+Wie geht's weiter?
+
+
 ## --
 Was habe ich gemacht?
 
