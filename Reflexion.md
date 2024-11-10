@@ -89,11 +89,13 @@ Bilder einfügen und passend strukturieren.
 
 ## -- 08.11.2024
 Was habe ich gemacht?
+Ich habe eine spezielles Rad implementiert, dass die Farbpalette je nach Saison sich ändert.
 
 Wo gabs Probleme?
+Die Zentrierung und wie es Funktionieren sollte.
 
 Wie geht's weiter?
-
+Bilder anhand der Saisons ändern.
 
 ## --
 Was habe ich gemacht?
