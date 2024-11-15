@@ -97,6 +97,16 @@ Die Zentrierung und wie es Funktionieren sollte.
 Wie geht's weiter?
 Bilder anhand der Saisons ändern.
 
+## -- 15.11.2024
+Was habe ich gemacht?
+Ich habe den Rad für den Saisonwechsel verbessert und dass es automatisch die richtige Saison wählt.
+
+Wo gabs Probleme?
+Layout Fehler usw.
+
+Wie geht's weiter?
+Die Bilder anhand dem Saison ändern.
+
 ## --
 Was habe ich gemacht?
 
