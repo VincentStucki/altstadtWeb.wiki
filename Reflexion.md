@@ -100,6 +100,7 @@ Bilder anhand der Saisons ändern.
 ## -- 15.11.2024
 Was habe ich gemacht?
 Ich habe den Rad für den Saisonwechsel verbessert und dass es automatisch die richtige Saison wählt.
+Habe noch die Codestruktur verbessert.
 
 Wo gabs Probleme?
 Layout Fehler usw.
