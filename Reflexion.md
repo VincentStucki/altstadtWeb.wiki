@@ -108,6 +108,17 @@ Layout Fehler usw.
 Wie geht's weiter?
 Die Bilder anhand dem Saison ändern.
 
+## -- 22.11.2024
+Was habe ich gemacht?
+Ich habe geschaut welche Backend add-ons ich hinzufüge. 3 Ideen, CMS mit Stapi, Benutzerinteraktion und live Wetter.
+Ich habe angefangen mit Stapi und habe jetzt Text und Bild gefetched.
+
+Wo gabs Probleme?
+Wie Stapi überhaupt funktioniert und wie ich die Bild Url bekomme. Ich habe es aber gelöst
+
+Wie geht's weiter?
+Die restlichen Bilder im Content-Manager hinzufügen und auf der Webseite ausgeben
+
 ## --
 Was habe ich gemacht?
 
