@@ -119,6 +119,22 @@ Wie Stapi überhaupt funktioniert und wie ich die Bild Url bekomme. Ich habe es 
 Wie geht's weiter?
 Die restlichen Bilder im Content-Manager hinzufügen und auf der Webseite ausgeben
 
+## -- 29.11.2024
+Was habe ich gemacht?
+**React-Komponenten entwickelt:** Ich habe an der `Orte`-Komponente in React gearbeitet, die es ermöglicht, eine Liste von Orten basierend auf der Saison zu rendern. Dabei wurde ein API-Aufruf an `http://localhost:1337/api/ortes?populate=*` gemacht, um die Ortsdaten zu erhalten und sie in einer Grid-Darstellung zu zeigen.
+  
+
+Wo gabs Probleme?
+- **`season` Prop war `undefined`:** Beim Debuggen stellte sich heraus, dass die `season`-Prop in der `Orte`-Komponente anfangs `undefined` war, was dazu führte, dass die Filter-Funktion nicht wie erwartet funktionierte. Es war notwendig, die Prop korrekt zu übergeben und sicherzustellen, dass sie im Komponenten-Aufruf gesetzt wurde.
+
+- **`orte` Array zeigte `[object Object]`:** Beim Versuch, das `orte`-Array zu loggen, erhielt ich nur `[object Object]` anstatt der gewünschten Objektstruktur. Ich habe dies durch die Verwendung von `JSON.stringify()` zur besseren Visualisierung der Objektdaten gelöst.
+
+
+Wie geht's weiter?
+- **Optimierung der API-Antwort:** Ich werde weiterhin die API-Daten im richtigen Format prüfen und sicherstellen, dass die Filter-Funktion auf die richtige Eigenschaft zugreift. Eventuell kann ich die Antwort der API vorher transformieren, falls die Struktur nicht der erwarteten entspricht.
+
+- **Weitere Entwicklung der Ort-Komponente:** Ich werde die `Orte`-Komponente weiter ausbauen, z.B. durch das Hinzufügen von Features wie einem Suchfilter oder einer besseren Darstellung der Orte je nach Saison.
+
 ## --
 Was habe ich gemacht?
 
