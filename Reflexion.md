@@ -153,6 +153,41 @@ Wie geht's weiter?
 - Layout und Emoji-Logik weiter verbessern, sodass die Wettercodes dynamisch passende Symbole anzeigen.
 - Option zur Aktualisierung der Daten hinzufügen und ggf. weitere Funktionen (z. B. stündliche Vorhersagen) implementieren.
 
+## 13.12.2024
+
+Was habe ich gemacht?
+- **Wetterdaten-Abfrage und Darstellung:**  
+  Ich habe in meiner React-App das Laden von Wetterdaten implementiert. Die Wetterdaten werden über eine API abgerufen, die mit den geografischen Koordinaten von Winterthur (47.5, 8.7167) arbeitet. Die aktuellen Wetterinformationen und eine Temperaturanzeige wurden in die Navbar integriert.
+
+- **Zustand und Hook-Management:**  
+  Ich habe `useState` und `useEffect` verwendet, um den Zustand der Wetterdaten (`weatherData`) und die aktuelle Temperatur (`atmTemp`) zu verwalten. Der `useEffect`-Hook wird genutzt, um die Daten zu laden und den Zustand zu aktualisieren.
+
+- **Fehlerbehebung:**  
+  Während der Entwicklung trat ein Fehler auf, weil versucht wurde, auf `weatherData` zuzugreifen, bevor es vollständig geladen war, was zu einem "Cannot read properties of null"-Fehler führte. Ich habe das Problem behoben, indem ich sicherstellte, dass `atmTemp` nur gesetzt wird, wenn die Wetterdaten tatsächlich verfügbar sind.
+
+- **Saisonabhängige Anzeige:**  
+  Ich habe eine saisonabhängige Farbgestaltung in der App implementiert, die auf der aktuellen Jahreszeit basiert. Über `getCurrentSeason` wird automatisch die Saison bestimmt und die entsprechenden Farben für die Benutzeroberfläche angepasst.
+
+Wo gab es Probleme?
+- **Asynchronität und `null`-Zugriff:**  
+  Das Hauptproblem war der Zugriff auf `weatherData` und `current_weather`, bevor die Daten vollständig geladen waren. Dadurch trat der Fehler "Cannot read properties of null" auf. Dieser Fehler wurde durch die Verwendung eines zweiten `useEffect`-Hooks gelöst, der sicherstellt, dass die Temperatur nur gesetzt wird, wenn `weatherData` verfügbar ist.
+
+- **Datenladesynchronisation:**  
+  Da die Wetterdaten asynchron geladen werden, gab es einen Moment, in dem die Komponente versuchte, auf diese Daten zuzugreifen, bevor sie vollständig geladen waren. Das führte zu einem ungewollten Rendering mit `null`-Werten.
+
+Wie geht's weiter?
+- **Fehlerbehebung und Tests:**  
+  Ich werde sicherstellen, dass alle asynchronen Daten korrekt behandelt werden, um ähnliche Fehler in anderen Bereichen der Anwendung zu vermeiden. Außerdem werde ich Unit-Tests implementieren, um die Robustheit der App zu gewährleisten.
+
+- **Weiterentwicklung der App:**  
+  Ich werde die Wetterdaten visuell weiter ausbauen, indem ich zusätzlich zu den Temperaturen auch andere Wetterinformationen wie Windgeschwindigkeit, Luftfeuchtigkeit oder Wetterbeschreibung anzeige.
+
+- **Optimierung der Benutzeroberfläche:**  
+  Ich plane, die saisonale Gestaltung zu verfeinern, um eine noch klarere Unterscheidung zwischen den Jahreszeiten zu erzielen und den Nutzern eine ansprechendere visuelle Erfahrung zu bieten.
+
+- **Implementierung zusätzlicher Features:**  
+  Weitere Features, wie eine detaillierte Wettervorhersage für mehrere Tage oder eine geographische Standortbestimmung des Nutzers, sollen in der nächsten Phase hinzugefügt werden.
+
 ## --
 Was habe ich gemacht?
 
