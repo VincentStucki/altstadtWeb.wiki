@@ -153,8 +153,7 @@ Wie geht's weiter?
 - Layout und Emoji-Logik weiter verbessern, sodass die Wettercodes dynamisch passende Symbole anzeigen.
 - Option zur Aktualisierung der Daten hinzufügen und ggf. weitere Funktionen (z. B. stündliche Vorhersagen) implementieren.
 
-## 13.12.2024
-
+## -- 13.12.2024
 Was habe ich gemacht?
 - **Wetterdaten-Abfrage und Darstellung:**  
   Ich habe in meiner React-App das Laden von Wetterdaten implementiert. Die Wetterdaten werden über eine API abgerufen, die mit den geografischen Koordinaten von Winterthur (47.5, 8.7167) arbeitet. Die aktuellen Wetterinformationen und eine Temperaturanzeige wurden in die Navbar integriert.
