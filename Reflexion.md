@@ -213,6 +213,43 @@ Wie geht’s weiter?
 
 Das Projekt scheint auf einem guten Weg zu sein, und die nächsten Schritte wären, die Funktionen zu verfeinern und das UI weiter zu optimieren.
 
+## -10.01.2025
+
+Was habe ich gemacht?
+
+Ich habe das Layout für die Karte und den Wetterkalender so angepasst, dass sie auf größeren Bildschirmen nebeneinander angezeigt werden und auf kleineren Bildschirmen (z.B. auf Mobilgeräten) der Kalender unter die Karte verschoben wird. Dafür habe ich Flexbox verwendet, um die beiden Elemente in einem flexiblen Container zu platzieren. Zudem wurde eine Medienabfrage (`@media`) hinzugefügt, um die Anordnung bei Bildschirmgrößen unter 768px zu ändern.
+
+Wichtige Änderungen:
+1. **Flexbox-Layout** für die Karte und den Kalender:
+   - Beide Elemente werden nebeneinander angezeigt (`flex-direction: row`).
+   - `flex-wrap: wrap` sorgt dafür, dass bei kleineren Bildschirmen die Elemente umgebrochen werden können.
+
+2. **Responsive Design**:
+   - Bei einer Bildschirmbreite von weniger als 768px wird die Anordnung von nebeneinander (`row`) auf untereinander (`column`) umgestellt.
+   - Beide Elemente werden mit `align-items: center` zentriert, um das Layout auf mobilen Geräten ansprechend zu gestalten.
+
+Wo gab's Probleme?
+
+1. **Flexbox-Konfiguration**: Beim Erstellen des Layouts musste darauf geachtet werden, dass beide Elemente (Karte und Kalender) bei größeren Bildschirmen nebeneinander, aber bei kleineren Bildschirmen untereinander dargestellt werden. Dies erfordert eine korrekte Konfiguration von `flex` und `flex-wrap`.
+   
+2. **Zentrierung auf mobilen Geräten**: Die Herausforderung war es, beide Elemente sowohl nebeneinander als auch zentriert darzustellen, wenn der Bildschirm auf kleiner umschaltet. Eine präzise Medienabfrage musste geschrieben werden, um diese Umstellung korrekt durchzuführen.
+
+3. **Verwendung von `max-width` und `min-width`**: Es gab die Notwendigkeit, für beide Elemente `min-width` und `max-width` festzulegen, um sicherzustellen, dass die Karte und der Kalender auf verschiedenen Bildschirmgrößen gut dargestellt werden.
+
+Wie geht's weiter?
+
+1. **Testen auf verschiedenen Bildschirmgrößen**: Es sollte auf verschiedenen Geräten getestet werden, um sicherzustellen, dass das Layout sowohl auf großen als auch auf kleinen Bildschirmen funktioniert. Besonders wichtig sind dabei Tablets und Smartphones.
+
+2. **Anpassung der Abstände**: Die Abstände zwischen Karte und Kalender müssen möglicherweise noch weiter angepasst werden, um das visuelle Gleichgewicht zu verbessern, insbesondere auf kleineren Bildschirmen.
+
+3. **Fehlerbehebung und Feinabstimmung**: Falls es in bestimmten Bildschirmgrößen noch Darstellungsprobleme gibt, müssen eventuell noch kleinere Anpassungen in den CSS-Stilen vorgenommen werden. Zum Beispiel könnte das Verhalten bei sehr kleinen Bildschirmen optimiert werden.
+
+4. **Weitere Designverbesserungen**: Es könnte hilfreich sein, zusätzliche Animationen oder Übergänge hinzuzufügen, um das Design noch interaktiver und ansprechender zu gestalten.
+
+### Nächste Schritte:
+- Testen des Layouts auf realen Geräten (z.B. Smartphones und Tablets).
+- Feinjustierung der Flexbox-Eigenschaften.
+- Implementierung von visuellen Verbesserungen und Animationen, um das Benutzererlebnis zu optimieren.
 
 ## --
 Was habe ich gemacht?
