@@ -273,6 +273,10 @@ Wo gabs Probleme?
    - **Lösung**: Die URL wurde mit `http://localhost:1337${event.picture.url}` dynamisch angepasst.  
 
 Wie geht's weiter?
+- **Filter hinzufügen**: Events nach Datum, Kategorie oder Ort filtern.  
+- **Responsivität verbessern**: Darstellung auf kleineren Bildschirmen optimieren.  
+
+
 
 ## --
 Was habe ich gemacht?
