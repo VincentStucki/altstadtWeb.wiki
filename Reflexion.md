@@ -246,10 +246,33 @@ Wie geht's weiter?
 
 4. **Weitere Designverbesserungen**: Es könnte hilfreich sein, zusätzliche Animationen oder Übergänge hinzuzufügen, um das Design noch interaktiver und ansprechender zu gestalten.
 
-### Nächste Schritte:
+Nächste Schritte:
 - Testen des Layouts auf realen Geräten (z.B. Smartphones und Tablets).
 - Feinjustierung der Flexbox-Eigenschaften.
 - Implementierung von visuellen Verbesserungen und Animationen, um das Benutzererlebnis zu optimieren.
+
+## -- 17.01.2025
+Was habe ich gemacht?
+- Eine React-Komponente `Events` erstellt, die Event-Daten von einer API (`http://localhost:1337/api/events`) lädt und in Form von Karten darstellt.  
+- Das Design der Karten wurde in CSS angepasst, inklusive Hover-Effekte und responsiver Darstellung.  
+- Eine Karten-Flip-Animation implementiert, die bei Klick auf eine Karte die Rückseite mit der Beschreibung anzeigt.  
+- Die Animation wurde mit CSS (`transform: rotateY`) und dem State-Management von React umgesetzt.  
+- Die Karten sind flexibel und passen sich der Anzahl der Events sowie der Größe des Bildschirms an.  
+
+Wo gabs Probleme?
+1. **Event-Daten laden**:  
+   - Anfangs war der Zugriff auf die verschachtelten API-Daten (`response.data.data`) fehlerhaft.  
+   - **Lösung**: Die Struktur der API-Daten wurde mit `console.log` analysiert, und die richtige Zugriffsmethode implementiert.  
+
+2. **Flip-Animation**:  
+   - Probleme mit der Synchronisierung zwischen CSS-Animation und React-States.  
+   - **Lösung**: Zusätzliche Klasse (`is-flipped`) verwendet, die per State gesetzt wird, um den Flip zu steuern.  
+
+3. **Bilder laden**:  
+   - Bilder wurden nicht angezeigt, weil die URL falsch zusammengesetzt war.  
+   - **Lösung**: Die URL wurde mit `http://localhost:1337${event.picture.url}` dynamisch angepasst.  
+
+Wie geht's weiter?
 
 ## --
 Was habe ich gemacht?
